@@ -1,4 +1,4 @@
-| Scenario |                    Source                    |   Stimulus   | Environment | artifact|Response | Measure | Affected Quality Attribute |
+| Scenario |                    Source        |   Stimulus   | Environment | artifact|Response | Measure | Affected Quality Attribute |
 |:--------:|:---------------------:|:------------:|:-----------:|:---------:|:--------:|:-------:|:--------------------------:|
 | 1 | Participation Sysstem | Ask information about a user| Runtime | Participants|Participation System obtains the required information in less than 15 seg at any time in the day| The required information is obtained|  AT001   
 | 2 | Student developer |A new parser is introduced | Development 				|Parser |Change is successfully introduced|The system is compiled and passes all the tests without errors |   AT002  | 
