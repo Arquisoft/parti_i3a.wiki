@@ -4,8 +4,8 @@
 | 2 | Student developer |A new parser is introduced | Development 				|Parser |Change is successfully introduced|The system is compiled and passes all the tests without errors |   AT002  | 
 | 3 | Student developer| A new option is implemented for the report file		| Development| ReportWriter, DBUpdate and Parser|The option is implemented with minimal changes that affect only the report writer module| Less than one day of work|  AT003  | 
 | 4 | Student developer |A new output format is added | Development 			| Participants and DBManagement|The new output format is included with minimal changes to existing code.|  Less than one day of work| AT004  | 
-| 5 | student developer |The option to change user's password is introduced 	|Development|Participants and DBManagement  ||  Less than one day of work| AT005  | 
-| 6 | student developer | A new format is added to the web service| Development |Participants ||  Less than 2 days of work| AT006  | 
+| 5 | student developer |The option to change user's password is introduced 	|Development|Participants and DBManagement  |The password of a user is successfully changes|  Less than one day of work| AT005  | 
+| 6 | student developer | A new format is added to the web service| Development |Participants |The new format is implemented |  Less than 2 days of work| AT006  | 
 | 7 | System administrator| Load an Excel file into the System (DB) |Runtime 	| Parser, DBUpdate and ReportWriter |Loading an excel file without errors is done in a reasonable time. |  < 1 second for each 10 Participants participant |AT007  | 
 | 8 | Student developer |Load an Excel file into the system (DB) | Development/Runtime | Parser, DBUpdate and ReportWriter (Optional)|Loading data should be done in a safe way| It is not possible to get access to the users’ personal data except by the system administrator who cannot get access to the password.  | AT008  | 
 9|Participants	|Get access to the application	|Runtime	|Participants	|A user can get access to his data but not to other user's data	|Access to data is enabled only if the pair user name/password is correct	|AT009
@@ -16,7 +16,7 @@
 |14|System administrator	|Deploys the system	|Deployment|	CitizensLoader, Participants	|The system is deployed in a production environment	|The system can be deployed by a system administrator in less than an hour.	|AT014
 |15|Council|	Get access to the Dashboard	|Runtime|	Dashboard	|Show different statistics depending in who access to the Dashboard|	The system shows statistics in less than 2s whenever the council logs into the system 	|AT015
 |16|Council |	View the dashboard statistics	|Runtime|	Dashboard	|Show graphically the results of participation system	|The graphs must update dynamically, as an event is produced	|AT016
-|17|Citizen|	Vote a proposal	Runtime	Participation System, Dashboard	|The system will not show information about who made the vote because the votes are anonymous|	Information of the votes are not showed.|	AT017
+|17|Citizen|	Vote a proposal	|Runtime	|Participation System, Dashboard	|The system will not show information about who made the vote because the votes are anonymous|	Information of the votes are not showed.|	AT017
 |18|Council |	Get access to the Dashboard	|Runtime |	Dashboard|	The dashboard will request the Council staff a login and password to enter to the system|	Not allowed users will see a 403 error if they try to login, allowed users will see the Dashboard. |	AT018
 |19|Citizen	|Vote a proposal	|Runtime|	Participation System|	A proposal voted will not allow to be voted again	|The system will not allow the option to vote a proposal that has been voted|	AT019
 |20|Student developer|	Test the system with a simulator that send random events to the Kafka Stream each 5 s|	Test phase	|Dashboard	|The event will be represented in the Dashboard with a graphic	|Each 5 s a new event will be visualized in the Dashboard	|AT020
