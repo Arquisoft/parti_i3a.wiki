@@ -1,6 +1,6 @@
 | Scenario |                    Source                    |   Stimulus   | Environment | Response | Measure | Affected Quality Attribute |
 |:--------:|:--------------------------------------------:|:------------:|:-----------:|:--------:|:-------:|:--------------------------:|
-| 1 | Participation Sysstem | Ask information about a user| Runtime | Participants|Participation System obtains the required information in less than 15 seg at any time in the day| The required information is obtained|  AT001  | 
+| 1 | Participation Sysstem | Ask information about a user| Runtime | Participants|Participation System obtains the required information in less than 15 seg at any time in the day| The required information is obtained|  AT001   
 | 2 | Student developer |A new parser is introduced | Development 				|Parser |Change is successfully introduced|The system is compiled and passes all the tests without errors |   AT002  | 
 | 3 | Student developer| A new option is implemented for the report file		| Development| ReportWriter, DBUpdate and Parser|The option is implemented with minimal changes that affect only the report writer module| Less than one day of work|  AT003  | 
 | 4 | Student developer |A new output format is added | Development 			| Participants and DBManagement|The new output format is included with minimal changes to existing code.|  Less than one day of work| AT004  | 
