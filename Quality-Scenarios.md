@@ -1,5 +1,5 @@
-| Scenario |                    Source                    |   Stimulus   | Environment | Response | Measure | Affected Quality Attribute |
-|:--------:|:--------------------------------------------:|:------------:|:-----------:|:--------:|:-------:|:--------------------------:|
+| Scenario |                    Source                    |   Stimulus   | Environment | artifact|Response | Measure | Affected Quality Attribute |
+|:--------:|:--------------------------------------------:|:------------:|:-----------:|:---------:|:--------:|:-------:|:--------------------------:|
 | 1 | Participation Sysstem | Ask information about a user| Runtime | Participants|Participation System obtains the required information in less than 15 seg at any time in the day| The required information is obtained|  AT001   
 | 2 | Student developer |A new parser is introduced | Development 				|Parser |Change is successfully introduced|The system is compiled and passes all the tests without errors |   AT002  | 
 | 3 | Student developer| A new option is implemented for the report file		| Development| ReportWriter, DBUpdate and Parser|The option is implemented with minimal changes that affect only the report writer module| Less than one day of work|  AT003  | 
@@ -14,7 +14,6 @@
 |12|Citizen Participation System	|Access to the web service	|Runtime|	Participants|	The participation System requests information about a user by passing a combination of user name and password	|A 200 OK response is sent with the correct format if the combination is OK or a failure information is returned|	AT012
 |13|Student developer|	Develops the system	|Development|	Participants, CitizensLoader|	The student developers can implement the system|	The system can be implemented and testes in 2/3 weeks by third year undergraduate students.	AT013
 |14|System administrator	|Deploys the system	|Deployment|	CitizensLoader, Participants	|The system is deployed in a production environment	The system can be deployed by a system administrator in less than an hour.	|AT014
-  |
 |15|Council|	Get access to the Dashboard	|Runtime|	Dashboard	|Show different statistics depending in who access to the Dashboard|	The system shows statistics in less than 2s whenever the council logs into the system 	|AT015
 |16|Council |	View the dashboard statistics	|Runtime|	Dashboard	|Show graphically the results of participation system	|The graphs must update dynamically, as an event is produced	|AT016
 |17|Citizen|	Vote a proposal	Runtime	Participation System, Dashboard	|The system will not show information about who made the vote because the votes are anonymous|	Information of the votes are not showed.|	AT017
