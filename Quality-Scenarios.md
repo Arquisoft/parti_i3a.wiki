@@ -1,5 +1,10 @@
 | Scenario |                    Source                    |   Stimulus   | Environment | Response | Measure | Affected Quality Attribute |
 |:--------:|:--------------------------------------------:|:------------:|:-----------:|:--------:|:-------:|:--------------------------:|
-|   AT001  | The system must be able to process data 24x7 | Availability |             |          |         |                            |
-|   AT002  |                                              |              |             |          |         |                            |
-|          |                                              |              |             |          |         |                            |
+| 1 | Participation Sysstem | Ask information about a user| Runtime | Participants|Participation System obtains the required information in less than 15 seg at any time in the day| The required information is obtained|  AT001  | 
+| 2 | Student developer |A new parser is introduced | Development 				|Parser |Change is successfully introduced|The system is compiled and passes all the tests without errors |   AT002  | 
+| 3 | Student developer| A new option is implemented for the report file		| Development| ReportWriter, DBUpdate and Parser|The option is implemented with minimal changes that affect only the report writer module| Less than one day of work|  AT003  | 
+| 4 | Student developer |A new output format is added | Development 			| Participants and DBManagement|The new output format is included with minimal changes to existing code.|  Less than one day of work| AT004  | 
+| 5 | student developer |The option to change user's password is introduced 	|Development|Participants and DBManagement  ||  Less than one day of work| AT005  | 
+| 6 | student developer | A new format is added to the web service| Development |Participants ||  Less than 2 days of work| AT006  | 
+| 7 | System administrator| Load an Excel file into the System (DB) |Runtime 	| Parser, DBUpdate and ReportWriter |Loading an excel file without errors is done in a reasonable time. |  < 1 second for each 10 Participants participant |AT007  | 
+| 8 | Student developer |Load an Excel file into the system (DB) | Development/Runtime | Parser, DBUpdate and ReportWriter (Optional)|Loading data should be done in a safe way| It is not possible to get access to the users’ personal data except by the system administrator who cannot get access to the password.  | AT008  | 
