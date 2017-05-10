@@ -11,3 +11,10 @@ The dashboard updates the information dynamically and in real time without user 
 3. Then, you can run the project in Eclipse as _Spring Boot App_ or _Java Application_.
 4. Now, as once an user registered in the database is logged in the system, it will observe that several Proposals are being created. 
 Some of them receive votes and comments from other citizens and all the stats are recorded automatically in the dashboard to show the council real time information.
+
+Several users already exist in the database you can use them for testing purposes:
+> **login**: pablo@example.com **password**: asdf
+
+> **login**: david@example.com **password**: asdf
+
+> **login**: freije@example.com **password**: asdf
