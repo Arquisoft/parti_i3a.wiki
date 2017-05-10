@@ -30,7 +30,7 @@ In case that the password is changed, the system will respond with a **200 OK**,
 
 Just enter into our web-application through Heroku!
 
-[![GuestUsers Heroku](https://img.shields.io/badge/View%20on-Heroku-ff69b4.svg)](http://parti-i3a.herokuapp.com/) 
+[![GuestUsers Heroku](https://img.shields.io/badge/View%20on-Heroku-ff69b4.svg)](http://participants-i3a.herokuapp.com/participants_i3a/) 
 
 You can log into the system with one of the users that are already registered in the database:
 > **login**: pablo@example.com **password**: asdf
