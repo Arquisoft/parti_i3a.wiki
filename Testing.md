@@ -1,7 +1,7 @@
 To ensure every module of our system is working the way it is expected we have implemented 4 types of tests:
 * ## Unitary Tests
 This kind of tests ensure that every independent small unit of code is working correctly. Right now we have
-68% of codecoverage, which means 68% of our total code is tested independently.
+72% of codecoverage, which means 68% of our total code is tested independently.
 * ## Integration Tests
 These tests are to ensure that the whole system is working correctly together. To test this
 we use travis continuous integration which keeps us updated at all times about the current
