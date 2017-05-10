@@ -10,7 +10,7 @@ state of the system.
 These tests are used to test the amount of users out system can hold simultaneously. To test this
 we use Gatling, which is a framework to write tests in scala that allows us to simulate several
 scenarios with a given amount of users and see the response of our system.
-*## Acceptance test
+* ## Acceptance test
 These tests objective is to check that out system does what it has to do. To test this, we use Cucumber, 
 which is a framework based on Jenkins, that allows us to write tests in a more or less natural language
 and check the behaviour of our system.
